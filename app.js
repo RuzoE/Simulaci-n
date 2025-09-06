@@ -149,8 +149,8 @@ document.getElementById('demo').addEventListener('click', ()=>{
   document.getElementById('mean').value = 4;
   document.getElementById('a').value = 2;
   document.getElementById('b').value = 5;
-  document.getElementById('u_arr').value = '0.1, 0.2, 0.3, 0.4, 0.5';
-  document.getElementById('u_srv').value = '0.1, 0.2, 0.3, 0.4, 0.5';
+  document.getElementById('u_arr').value = '0.1, 0.2, 0.3, 0.4, 0.5,';
+  document.getElementById('u_srv').value = '0.1, 0.2, 0.3, 0.4, 0.5,';
   runSim();
 });
 

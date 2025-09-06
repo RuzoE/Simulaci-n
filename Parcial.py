@@ -6,8 +6,8 @@ def sim_cafeteria(
     n: int = 6,
     mean_interarrival: float = 4.0,   # media de la exponencial
     a: float = 2.0, b: float = 5.0,   # intervalo de la uniforme
-    u_arrivals: Optional[List[float]] = None,   # U para interarribos (opcional)
-    u_services: Optional[List[float]] = None,   # U para servicios (opcional)
+    u_arrivals: Optional[List[float]] = None,   
+    u_services: Optional[List[float]] = None,   
     seed: Optional[int] = None
 ):
     """
@@ -83,11 +83,7 @@ def sim_cafeteria(
 # EJEMPLO 1: Reproducir tu cuaderno
 # (U de interarribos: 0.1, 0.2, 0.3, 0.4, 0.5, y agrego uno más para completar 6)
 print("\n=== EJEMPLO 1: Reproduciendo tus valores U ===")
-u_a = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6]   # agrega o cambia si quieres
+u_a = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6]   
 u_s = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6]
 sim_cafeteria(n=6, mean_interarrival=4, a=2, b=5, u_arrivals=u_a, u_services=u_s)
 
-# ============================
-# EJEMPLO 2: Generar aleatorios con semilla (para replicar)
-# print("\n=== EJEMPLO 2: Aleatorios con semilla ===")
-# sim_cafeteria(n=6, mean_interarrival=4, a=2, b=5, seed=123)
